@@ -28,6 +28,8 @@ PRODUCT_PACKAGES += \
     stats \
     ThemePicker \
     GameSpace \
+    LMOFreeform \
+    LMOFreeformSidebar \
     OmniJaws
 
 # SystemUI plugins
