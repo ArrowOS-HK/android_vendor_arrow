@@ -17,7 +17,6 @@
 PRODUCT_PACKAGES += \
     BluetoothExt \
     SimpleCalendar \
-    DuckDuckGo \
     ExactCalculator \
     CertifiedKeyboxOverlay \
     LatinIME \
