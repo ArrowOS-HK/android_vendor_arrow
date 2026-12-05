@@ -1,0 +1,9 @@
+package {
+    default_applicable_licenses: ["vendor_arrow_license"],
+}
+
+runtime_resource_overlay {
+    name: "WannuiSignalOverlay",
+    theme: "WannuiSignalOverlay",
+    product_specific: true,
+}

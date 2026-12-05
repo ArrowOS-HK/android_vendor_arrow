@@ -1,0 +1,9 @@
+package {
+    default_applicable_licenses: ["vendor_arrow_license"],
+}
+
+runtime_resource_overlay {
+    name: "ButterflySignalOverlay",
+    theme: "ButterflySignalOverlay",
+    product_specific: true,
+}

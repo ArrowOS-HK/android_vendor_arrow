@@ -1,0 +1,9 @@
+package {
+    default_applicable_licenses: ["vendor_arrow_license"],
+}
+
+runtime_resource_overlay {
+    name: "IconPackOOSAndroidOverlay",
+    theme: "IconPackOOSAndroid",
+    product_specific: true,
+}

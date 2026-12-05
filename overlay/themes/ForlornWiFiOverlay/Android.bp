@@ -1,0 +1,9 @@
+package {
+    default_applicable_licenses: ["vendor_arrow_license"],
+}
+
+runtime_resource_overlay {
+    name: "ForlornWiFiOverlay",
+    theme: "ForlornWiFiOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,9 @@
+package {
+    default_applicable_licenses: ["vendor_arrow_license"],
+}
+
+runtime_resource_overlay {
+    name: "InsideSignalOverlay",
+    theme: "InsideSignalOverlay",
+    product_specific: true,
+}
