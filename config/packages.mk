@@ -18,7 +18,6 @@ PRODUCT_PACKAGES += \
     BluetoothExt \
     SimpleCalendar \
     ExactCalculator \
-    CertifiedKeyboxOverlay \
     LatinIME \
     Launcher3QuickStep \
     ParallelSpace \
