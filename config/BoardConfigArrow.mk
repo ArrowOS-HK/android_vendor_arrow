@@ -19,4 +19,10 @@ ifeq ($(BOARD_USES_QCOM_HARDWARE),true)
 include vendor/arrow/config/BoardConfigQcom.mk
 endif
 
+# Dolby
+TARGET_USE_DOLBY ?= false
+ifeq ($(strip $(TARGET_USE_DOLBY)),true)
+include vendor/lunaris/dolby/BoardConfigDolby.mk
+endif
+
 include vendor/arrow/config/BoardConfigSoong.mk
