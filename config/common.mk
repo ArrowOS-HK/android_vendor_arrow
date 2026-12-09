@@ -57,6 +57,13 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/android.hardware.biometrics.face.xml
 endif
 
+# Dolby
+TARGET_USE_DOLBY ?= false
+
+ifeq ($(strip $(TARGET_USE_DOLBY)),true)
+    $(call inherit-product-if-exists, vendor/lunaris/dolby/dolby.mk)
+endif
+
 # init file
 PRODUCT_COPY_FILES += \
     vendor/arrow/prebuilt/common/etc/init/init.arrow-system_ext.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.arrow-system_ext.rc \
